@@ -1,0 +1,7 @@
+{
+  "plastic": 0,
+  "paper_cardboard": 1,
+  "food_organic": 2,
+  "metal_glass": 3,
+  "general_nonrecyclable": 4
+}
